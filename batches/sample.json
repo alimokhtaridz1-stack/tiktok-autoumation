@@ -1,0 +1,76 @@
+{
+  "name": "sample",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "videos": [
+    {
+      "id": "tip-cards",
+      "title": "Three short coding habits",
+      "items": [
+        {
+          "type": "script",
+          "path": "assets/placeholders/scripts/tip-cards.txt"
+        }
+      ]
+    },
+    {
+      "id": "desk-story",
+      "title": "Still images plus a short story",
+      "items": [
+        {
+          "type": "image",
+          "path": "assets/placeholders/images/desk.png",
+          "duration": 2.4,
+          "caption": "Start with one clear idea"
+        },
+        {
+          "type": "image",
+          "path": "assets/placeholders/images/notes.png",
+          "duration": 2.4,
+          "caption": "Say what to notice"
+        },
+        {
+          "type": "script",
+          "path": "assets/placeholders/scripts/desk-story.txt"
+        },
+        {
+          "type": "image",
+          "path": "assets/placeholders/images/ship.png",
+          "duration": 2.2,
+          "caption": "End with the next step"
+        }
+      ]
+    },
+    {
+      "id": "coding-mix",
+      "title": "Screen recording mixed with other clips",
+      "items": [
+        {
+          "type": "image",
+          "path": "assets/placeholders/images/desk.png",
+          "duration": 2.0,
+          "caption": "Placeholder still"
+        },
+        {
+          "type": "screen",
+          "path": "assets/placeholders/clips/coding-screen.mp4",
+          "fit": "contain",
+          "max_seconds": 4,
+          "caption": "Coding screen recording"
+        },
+        {
+          "type": "generated",
+          "path": "assets/placeholders/generated/broll.mp4",
+          "fit": "cover",
+          "max_seconds": 3.5,
+          "caption": "Generated clip"
+        },
+        {
+          "type": "script",
+          "path": "assets/placeholders/scripts/build-log.txt"
+        }
+      ]
+    }
+  ]
+}
